@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>净网小卫士 · 校园网络安全科普自测平台</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge">净网小卫士</span>
+        <h1>校园网络安全科普自测平台</h1>
+        <p class="subtitle">面向在校同学的网络安全知识科普与在线自测</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="block">
+      <h2 class="block-title"><span class="title-no">01</span>安全科普</h2>
+      <div id="tips" class="tips-grid"></div>
+    </section>
+
+    <section class="block">
+      <h2 class="block-title"><span class="title-no">02</span>自测答题</h2>
+      <p class="block-desc">从下方题库中作答，提交后给出得分与每题解析。</p>
+      <div id="quiz" class="quiz"></div>
+      <div class="quiz-actions">
+        <button id="btn-submit" class="btn-primary">提交答卷</button>
+        <button id="btn-reset" class="btn-ghost">重新作答</button>
+      </div>
+      <div id="result" class="result" hidden></div>
+    </section>
+
+    <section class="block">
+      <h2 class="block-title"><span class="title-no">03</span>密码强度检测</h2>
+      <p class="block-desc">输入一个准备使用的密码，平台只在本地浏览器内做强度判断，不会上传或保存。</p>
+      <div class="pwd-box">
+        <input id="pwd-input" type="text" placeholder="请输入密码" autocomplete="off" />
+        <div id="pwd-meter" class="pwd-meter"><span id="pwd-bar"></span></div>
+        <div id="pwd-feedback" class="pwd-feedback">尚未输入</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>作者：张瀚卿（信安12601）　指导教师：阿迪力·吐尔孙尼牙则　信息工程学院</p>
+      <p>本项目源代码托管于作者本人 GitHub 账号：<a id="repo-link" href="https://github.com/liaoyaun/campus-netsec-quiz" target="_blank" rel="noopener">github.com/liaoyaun/campus-netsec-quiz</a></p>
+    </div>
+  </footer>
+
+  <script src="js/questions.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
