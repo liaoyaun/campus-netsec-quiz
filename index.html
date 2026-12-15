@@ -30,12 +30,28 @@
       <div class="quiz-actions">
         <button id="btn-submit" class="btn-primary">提交答卷</button>
         <button id="btn-reset" class="btn-ghost">重新作答</button>
+        <button id="btn-wrong" class="btn-ghost">只练错题</button>
       </div>
       <div id="result" class="result" hidden></div>
     </section>
 
     <section class="block">
-      <h2 class="block-title"><span class="title-no">03</span>密码强度检测</h2>
+      <h2 class="block-title"><span class="title-no">03</span>学习统计与错题本</h2>
+      <p class="block-desc">答题记录只保存在本机浏览器，不上传服务器；可据此查看掌握情况并重练错题。</p>
+      <div class="stat-grid">
+        <div class="stat-card"><div class="stat-num" id="stat-rounds">0</div><div class="stat-label">累计答题次数</div></div>
+        <div class="stat-card"><div class="stat-num" id="stat-accuracy">--</div><div class="stat-label">累计正确率</div></div>
+        <div class="stat-card"><div class="stat-num" id="stat-last">--</div><div class="stat-label">最近一次得分</div></div>
+        <div class="stat-card"><div class="stat-num" id="stat-wrong">0</div><div class="stat-label">待巩固错题</div></div>
+      </div>
+      <div id="wrong-list" class="wrong-list" hidden></div>
+      <div class="quiz-actions">
+        <button id="btn-clear" class="btn-ghost">清空本机记录</button>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2 class="block-title"><span class="title-no">04</span>密码强度检测</h2>
       <p class="block-desc">输入一个准备使用的密码，平台只在本地浏览器内做强度判断，不会上传或保存。</p>
       <div class="pwd-box">
         <input id="pwd-input" type="text" placeholder="请输入密码" autocomplete="off" />

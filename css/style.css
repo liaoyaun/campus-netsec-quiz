@@ -157,7 +157,35 @@ body {
 .footer-inner { max-width: 960px; margin: 0 auto; font-size: 14px; }
 .site-footer a { color: #fff; }
 
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.stat-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+}
+.stat-num { font-size: 26px; font-weight: 700; color: var(--navy); }
+.stat-label { margin-top: 6px; font-size: 13px; color: var(--sub); }
+
+.wrong-list { display: grid; gap: 12px; }
+.wrong-item {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--warn);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.wrong-q { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+.wrong-e { font-size: 14px; color: var(--sub); }
+
 @media (max-width: 760px) {
   .tips-grid { grid-template-columns: 1fr; }
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
   .site-header h1 { font-size: 24px; }
 }
